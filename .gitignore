@@ -1,0 +1,9 @@
+.vscode
+checkpoints
+data
+venv
+*/__pycache__/
+archive
+*/*.exe
+*/go.mod
+*/go.sum
